@@ -56,8 +56,8 @@ installer (**More info → Run anyway**).
   routes, and folders. Importing again updates changed connections, also in
   the entries you duplicated from them, and keeps your clients, users,
   passwords, tags and pins.
-- **One-click logon** via SAP GUI Scripting (COM) when available, otherwise
-  launch + auto-type into the new login window only.
+- **One-click logon:** opens the SAP GUI login window and types the
+  credentials into that window only.
 - **Several logons per system:** duplicate an entry for another client or
   user.
 - Per-system alias, client, user, logon language, VPN note, notes, groups,
@@ -65,6 +65,10 @@ installer (**More info → Run anyway**).
 - **Two styles:** SAP (Horizon) and Windows, each light, dark or automatic.
 - SAP-compliant password generator; encrypted transfer bundles
   (AES-256-GCM) for moving entries and passwords to another PC.
+- **Transfer bundles ask first:** when an entry on the other PC is newer or
+  logs on differently, you choose which one to keep.
+- **Automatic backups:** the last 10 versions of your entries are kept,
+  without passwords.
 
 ## Screenshots
 
